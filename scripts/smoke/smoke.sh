@@ -2,7 +2,7 @@
 # Smoke test on an emulator: a look at the first fire, three days with the autopilot, the
 # season report, back to the title.
 PKG=com.anuragstpl.firelookout
-source "$(dirname "$0")/head.sh"
+source "$(dirname "$0")/${SMOKE_HEAD:-head.sh}"
 shot 01-title
 connect
 js "JSON.stringify({banner: getComputedStyle(document.documentElement).getPropertyValue('--banner'), top: getComputedStyle(document.documentElement).getPropertyValue('--top'), text: __g.text().slice(0,60)})"

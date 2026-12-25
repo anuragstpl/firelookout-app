@@ -1,0 +1,28 @@
+Fire Lookout is a wildfire lookout game. You sit in a lookout tower above the forest, watching the ridges all the way round. When smoke rises, find it, take a bearing and send the right crew before the fire spreads.
+
+HOW IT WORKS
+• Drag the view to look all the way round from your tower
+• Tap a column of smoke to take its bearing and distance
+• Pick a crew and send it: the bearing is on the button
+• Fires grow while you decide; one that gets too big spreads and burns forest
+
+THE RIGHT CREW FOR THE JOB
+• Ground crews: good for small fires, slow on the trails
+• Helicopter: fast, with a small water drop
+• Water bomber: stops anything, but needs time to reload
+• A crew that's too small knocks a fire down; send another to finish it
+
+A SUMMER SEASON
+• Thirty days, each a little hotter and busier
+• Cool mornings, hot and dry afternoons and gusty days that make fires grow faster
+• More crews join as the season goes on
+• A daily report with a map of the day's fires, the forest lost, your fastest spot and a ranger's note
+• A season report with your totals and your best run of perfect days
+
+FREE, FAIR ADS
+• Free to play, with no in-app purchases
+• A small banner on menu screens only, never while you're in the tower
+• Watch an optional video for a spare helicopter the next day
+• An occasional full-screen ad between days, never in the first three
+
+No account and no sign-up. Works offline. Your progress stays on your phone.
