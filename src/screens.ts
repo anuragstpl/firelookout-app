@@ -609,7 +609,7 @@ export function dayScreen(d: Day): Screen {
             if (!paused) {
               const need = fires
                 .map((r, i) => ({ r, i, sent: jobs.reduce((s, j, k) => s + (j && j.phase === "out" && j.fire === i ? d.crews[k].cap : 0), 0) }))
-                .filter(({ r, sent }) => live(r) && sent < r.level + 0.6)
+                .filter(({ r, i, sent }) => live(r) && sent < r.level + 0.6 && (r.spotted || clock - r.f.at >= 2 + (i % 4) * 1.5))
                 .sort((a, b) => b.r.level - a.r.level);
               if (need.length) {
                 const { r, i, sent } = need[0];
