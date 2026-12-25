@@ -1,0 +1,600 @@
+12-25 00:33:53.702  5468  5650 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:33:53.704  5468  5650 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:33:53.707  5468  5659 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:33:53.715  5468  5647 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:33:53.738  5468  5650 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:33:53.761  5468  5664 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:33:53.769  5468  6220 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:33:53.774  5468  5648 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:33:53.790  5468  5659 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:33:53.802  5468  5659 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:33:53.816  5468  6221 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:33:53.840  5468  6221 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:33:53.843  5468  5650 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:33:53.853  5468  5659 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:33:53.869  5468  5659 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:33:53.873  5468  6221 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:33:53.880  5468  6221 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:33:53.903  5468  6220 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:33:53.906  5468  5648 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:33:53.925  5468  5648 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:33:53.929  5468  6220 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:33:54.270  5468  6221 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:33:54.280  5468  5659 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:33:54.287  5468  5659 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:33:54.370  5468  6223 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:33:54.398  5468  6223 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:33:54.508  5959  5959 I chromium: [INFO:CONSOLE(1123)] "The jsLoaded GMSG has been sent", source: https://googleads.g.doubleclick.net/mads/static/sdk/native/sdk-core-v40.html (1123)
+12-25 00:33:54.600  5468  5664 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:33:54.665  3936  4000 W A       : Can't format flag AndroidGsaVelourJars__velour_crashtest_jar__name to integer.
+12-25 00:33:54.805  5468  6243 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:33:54.815  5468  6223 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:33:54.985  5468  5659 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:33:55.216  3936  3997 W A       : Can't format flag AndroidGsaVelourJars__velour_crashtest_jar__name to integer.
+12-25 00:33:55.595  2864  6308 W libc    : Access denied finding property "persist.adb.tls_server.enable"
+12-25 00:33:55.595  2864  6308 W libc    : Access denied finding property "service.adb.tls.port"
+12-25 00:33:56.847  5959  5959 I chromium: [INFO:CONSOLE(506)] "Refused to get unsafe header "X-Afma-Gcache-IsGcacheHit"", source: https://www.gstatic.com/mysidia/40ac1ac94340c1e30137f268a45c6d46.js?tag=addon/rewarded_video (506)
+12-25 00:33:56.848  5959  5959 I chromium: [INFO:CONSOLE(506)] "Refused to get unsafe header "X-Afma-Gcache-IsDownloaded"", source: https://www.gstatic.com/mysidia/40ac1ac94340c1e30137f268a45c6d46.js?tag=addon/rewarded_video (506)
+12-25 00:33:56.848  5959  5959 I chromium: [INFO:CONSOLE(506)] "Refused to get unsafe header "X-Afma-Gcache-CachedBytes"", source: https://www.gstatic.com/mysidia/40ac1ac94340c1e30137f268a45c6d46.js?tag=addon/rewarded_video (506)
+12-25 00:33:56.848  5959  5959 I chromium: [INFO:CONSOLE(506)] "Refused to get unsafe header "X-Afma-Gcache-IsGcacheHit"", source: https://www.gstatic.com/mysidia/40ac1ac94340c1e30137f268a45c6d46.js?tag=addon/rewarded_video (506)
+12-25 00:33:56.849  5959  5959 I chromium: [INFO:CONSOLE(506)] "Refused to get unsafe header "X-Afma-Gcache-IsDownloaded"", source: https://www.gstatic.com/mysidia/40ac1ac94340c1e30137f268a45c6d46.js?tag=addon/rewarded_video (506)
+12-25 00:33:56.849  5959  5959 I chromium: [INFO:CONSOLE(506)] "Refused to get unsafe header "X-Afma-Gcache-CachedBytes"", source: https://www.gstatic.com/mysidia/40ac1ac94340c1e30137f268a45c6d46.js?tag=addon/rewarded_video (506)
+12-25 00:33:57.025   360  1299 I GoldfishComponentStore: loading dll of path libcodec2_goldfish_vp9dec.so
+12-25 00:33:58.710  5468  6249 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:33:58.761  5468  6249 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:33:58.789  5468  6256 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:33:58.812  3936  4001 W A       : Can't format flag AndroidGsaVelourJars__velour_crashtest_jar__name to integer.
+12-25 00:33:58.818  5468  5647 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:33:58.885  5468  5647 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:33:58.890  5468  6249 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:33:58.923  5468  6249 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:33:58.933  5468  6256 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:33:58.955  5468  6256 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:33:58.966  5468  6249 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:33:58.982  5468  6245 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:33:58.985  5468  6245 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:33:58.998  5468  5647 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:33:59.012  5468  5649 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:33:59.028  5468  6246 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:33:59.032  5468  6246 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:33:59.038  5468  5659 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:33:59.060  5468  6243 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:33:59.067  5468  6243 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:33:59.086  5468  5649 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:33:59.093  5468  5649 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:33:59.103  5468  5649 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:33:59.113  5468  5647 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:33:59.134  5468  5647 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:33:59.153  5468  5647 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:33:59.164  5468  5647 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:33:59.173  5468  5650 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:33:59.212  5531  6240 I GmsDebugLogger: [73] 1801
+12-25 00:33:59.215  5468  6256 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:33:59.220  5531  6240 I GmsDebugLogger: [30] [VisionOcrDynamite.integ:231602402100000],[TfliteDynamiteDynamite.integ:264010405100800],[MlkitOcrCommon.optional:231818100800]
+12-25 00:33:59.222  5468  6256 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:33:59.224  5531  6240 I GmsDebugLogger: [83] 1 [vision.ocr]
+12-25 00:33:59.244  5468  6256 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:33:59.261  5468  6256 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:33:59.273  5468  6243 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:33:59.284  5468  6256 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:33:59.302  5468  6256 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:33:59.315  5468  6246 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:33:59.319  5468  6246 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:33:59.332  5468  6246 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:33:59.336  5468  5652 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:33:59.339  5468  6243 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:33:59.342  5468  6243 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:33:59.346  5468  6243 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:33:59.350  5468  6248 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:33:59.386  5468  5971 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:33:59.394  5468  6248 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:33:59.410  5468  6248 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:33:59.414  5468  6248 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:33:59.420  5468  5652 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:33:59.431  5468  5971 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:33:59.445  5468  5971 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:33:59.465  5468  5659 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:33:59.487  5468  5664 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:33:59.502  5468  5664 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:33:59.521  5468  5664 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:33:59.544  5468  5659 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:33:59.560  5468  5659 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:33:59.611  5531  6240 I GmsDebugLogger: [73] 1801
+12-25 00:33:59.617  5531  6240 I GmsDebugLogger: [30] [VisionOcrDynamite.integ:231602402100000],[TfliteDynamiteDynamite.integ:264010405100800],[MlkitOcrCommon.optional:231818100800]
+12-25 00:33:59.628  5531  6240 I GmsDebugLogger: [83] 1 [vision.ocr]
+12-25 00:33:59.715  5468  5659 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:33:59.803  5468  5971 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:33:59.848  6360  6360 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 00:33:59.873  5468  5647 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:33:59.875  6360  6360 I AndroidRuntime: Using default boot image
+12-25 00:33:59.875  6360  6360 I AndroidRuntime: Leaving lock profiling enabled
+12-25 00:33:59.994  5468  5647 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:34:00.096  6360  6360 D nativeloader: InitDefaultPublicLibraries for_preload=1: libandroid.so:libaaudio.so:libamidi.so:libbinder_ndk.so:libc.so:libcamera2ndk.so:libdl.so:libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libicu.so:libicui18n.so:libicuuc.so:libjnigraphics.so:liblog.so:libmediandk.so:libm.so:libnativehelper.so:libnativewindow.so:libOpenMAXAL.so:libOpenSLES.so:libRS.so:libstdc++.so:libsync.so:libvulkan.so:libwebviewchromium_plat_support.so:libz.so
+12-25 00:34:00.167  5468  5664 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:34:00.182  6360  6360 W libc    : Access denied finding property "ro.product.name_for_attestation"
+12-25 00:34:00.182  6360  6360 W libc    : Access denied finding property "ro.product.brand_for_attestation"
+12-25 00:34:00.182  6360  6360 W libc    : Access denied finding property "ro.product.model_for_attestation"
+12-25 00:34:00.183  6360  6360 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-25 00:34:00.304  5468  5647 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:34:00.366  5468  5647 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:34:00.369  5468  6256 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:34:00.372  5468  5647 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:34:00.422  5468  5647 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:34:00.436  5468  5647 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:34:00.439  5468  5649 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:34:00.441  5468  5652 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:34:00.480  5468  6221 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:34:00.494  5468  6354 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:34:00.502  5468  6221 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:34:00.513  5468  6221 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:34:00.528  5468  6221 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:34:00.538  5468  6221 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:34:00.561  5468  5650 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:34:00.584  5468  5650 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:34:00.600  5468  6379 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:34:00.610  5468  6221 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:34:00.622  5468  6379 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:34:00.663  5468  6379 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:34:00.688  5468  6223 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:34:00.715  5468  5649 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:34:00.737  5468  5664 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:34:00.744  5468  5664 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:34:00.751  5468  5664 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:34:00.758  5468  5664 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:34:00.760  5468  6379 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:34:00.778  5468  5649 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:34:00.788  5468  5649 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:34:00.792  5468  6381 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:34:00.806  5468  6381 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:34:00.810  5468  6381 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:34:00.813  5468  6381 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:34:00.818  5468  6381 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:34:00.823  5468  5664 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:34:00.827  5468  5664 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:34:00.831  5468  6381 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:34:00.837  5468  5647 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:34:00.841  5468  5647 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:34:00.845  5468  6249 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:34:00.849  5468  6249 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:34:00.853  5468  6249 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:34:00.857  5468  6221 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:34:00.861  5468  5649 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:34:00.865  5468  5647 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:34:00.869  5468  6381 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:34:00.873  5468  5664 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:34:00.878  5468  5649 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:34:00.883  5468  6381 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:34:00.891  5468  5664 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:34:00.904  5468  5664 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:34:00.913  5468  5647 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:34:00.921  5468  6381 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:34:00.929  5468  5647 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:34:00.939  5468  6381 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:34:00.947  5468  5652 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:34:00.953  5468  5647 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:34:00.960  5468  5647 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:34:00.964  5468  5664 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:34:00.966  5468  5664 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:34:00.970  5468  6381 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:34:00.975  5468  6381 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:34:00.979  5468  5652 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:34:00.984  5468  6249 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:34:00.990  5468  6381 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:34:00.995  5468  6381 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:34:01.000  5468  6249 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:34:01.004  5468  5647 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:34:01.008  5468  5664 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:34:01.013  5468  5652 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:34:01.018  5468  5652 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:34:01.022  5468  5652 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:34:01.027  5468  5664 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:34:01.031  5468  5652 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:34:01.036  5468  6249 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:34:01.040  5468  6221 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:34:01.044  5468  6381 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:34:01.047  5468  6249 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:34:01.051  5468  6221 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:34:01.055  5468  5649 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:34:01.060  5468  6249 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:34:01.065  5468  6221 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:34:01.070  5468  6221 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:34:01.074  5468  6221 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:34:01.078  5468  5647 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:34:01.082  5468  6249 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:34:01.087  5468  6249 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:34:01.094  5468  6249 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:34:01.101  5468  6249 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:34:01.108  5468  6381 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:34:01.114  5468  5664 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:34:01.119  5468  6249 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:34:01.123  5468  5664 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:34:01.129  5468  5664 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:34:01.134  5468  6221 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:34:01.138  5468  6221 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:34:01.142  5468  6249 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:34:01.145  5468  6249 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:34:01.150  5468  5652 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:34:01.155  5468  5649 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:34:01.159  5468  6249 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:34:01.164  5468  6381 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:34:01.168  5468  6221 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:34:01.173  5468  5664 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:34:01.181  5468  6249 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:34:01.189  5468  5652 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:34:01.199  5468  5652 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:34:01.202  5468  5649 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:34:01.207  5468  5664 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:34:01.212  5468  6249 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:34:01.216  5468  5647 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:34:01.218  5468  6221 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:34:01.220  5468  6221 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:34:01.224  5468  5664 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:34:01.234  5468  6381 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:34:01.243  5468  5664 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:34:01.250  5468  6379 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:34:01.256  5468  6379 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:34:01.265  5468  6379 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:34:01.280  5468  6379 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:34:01.301  5468  6379 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:34:01.318  5468  6248 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:34:01.338  5468  6248 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:34:01.347  5468  6381 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:34:01.364  5468  6381 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:34:01.392  5468  6381 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:34:01.400  5468  6221 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:34:01.426  6360  6360 D AndroidRuntime: Shutting down VM
+12-25 00:34:01.434  5468  6221 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:34:01.493  5468  6221 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:34:01.514  5468  6381 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:34:01.528  5468  6221 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:34:01.543  5468  6381 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:34:01.552  5468  5664 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:34:01.559  5468  6381 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:34:01.563  5468  6249 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:34:01.567  5468  5664 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:34:01.589  5468  6249 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:34:01.598  5468  5649 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:34:01.601  5468  5649 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:34:02.339  1601  1601 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=com.anuragstpl.firelookout fieldId=0 fieldName=null extras=null}, true)
+12-25 00:34:02.537  1601  1601 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=com.anuragstpl.firelookout fieldId=0 fieldName=null extras=null}, true)
+12-25 00:34:02.582   537   554 V WindowManager:     info={id=10 t=CHANGE f=0x0 trk=0 r=[0@Point(0, 0)] c=[{null m=CHANGE f=TRANSLUCENT|FLAG_IS_SYSTEM_WINDOW p=WCT{RemoteToken{4d6f007 Display{#0 state=ON size=1080x1920 ROTATION_0}}} leash=Surface(name=WindowToken{edd513c type=2024 android.os.BinderProxy@fb6c72f})/@0xcc7639c sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 1920) d=0},{null m=CHANGE f=TRANSLUCENT|FLAG_IS_SYSTEM_WINDOW p=WCT{RemoteToken{4d6f007 Display{#0 state=ON size=1080x1920 ROTATION_0}}} leash=Surface(name=WindowToken{4d40410 type=2024 android.os.BinderProxy@367f0d3})/@0x34e270f sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 1920) d=0},{null m=CHANGE f=TRANSLUCENT|FLAG_IS_SYSTEM_WINDOW p=WCT{RemoteToken{4d6f007 Display{#0 state=ON size=1080x1920 ROTATION_0}}} leash=Surface(name=WindowToken{6b95678 type=2019 android.os.BinderProxy@621fcd5})/@0x3fed46e sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 1920) d=0},{null m=CHANGE f=TRANSLUCENT|FLAG_IS_SYSTEM_WINDOW p=WCT{RemoteToken{4d6f007 Display{#0 state=ON size=1080x1920 ROTATION_0}}} leash=Surface(name=WindowToken{2a2a3c2 type=2000 android.os.BinderProxy@f3652a4})/@0x4806fe9 sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 1920) d=0},{WCT{RemoteToken{cdecd1f Task{71012ae #8 type=standard A=10192:com.anuragstpl.firelookout}}} m=CHANGE f=NONE p=WCT{RemoteToken{447c97a DefaultTaskDisplayArea@267029356}} leash=Surface(name=Task=8)/@0x71677c3 sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 1920) d=0},{WCT{RemoteToken{447c97a DefaultTaskDisplayArea@267029356}} m=CHANGE f=NONE p=WCT{RemoteToken{4d6f007 Display{#0 state=ON size=1080x1920 ROTATION_0}}} leash=Surface(name=DefaultTaskDisplayArea)/@0xaf4e8d sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 1920) d=0},{WCT{RemoteToken{4d6f007 Display{#0 state=ON size=1080x1920 ROTATION_0}}} m=CHANGE f=IS_DISPLAY leash=Surface(name=WindowedMagnification:0:31)/@0x51dae3 sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 1920) d=0}]}
+12-25 00:34:03.011   537  2654 I ActivityManager: Force stopping com.anuragstpl.firelookout appid=10192 user=0: from pid 6442
+12-25 00:34:03.012   537  2654 I ActivityManager: Killing 5959:com.anuragstpl.firelookout/u0a192 (adj 0): stop com.anuragstpl.firelookout due to from pid 6442
+12-25 00:34:03.012   537  2654 I ActivityManager: Killing 6018:com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0/u0a192i0 (adj 0): isolated not needed
+12-25 00:34:03.016   537  2654 W ActivityTaskManager: Force removing ActivityRecord{ab2bf29 u0 com.anuragstpl.firelookout/.MainActivity t8 f}}: app died, no saved state
+12-25 00:34:03.021   874   911 V WindowManagerShell: Transition requested: android.os.BinderProxy@7f6416f TransitionRequestInfo { type = CLOSE, triggerTask = TaskInfo{userId=0 taskId=8 displayId=0 isRunning=false baseIntent=Intent { flg=0x10000000 cmp=com.anuragstpl.firelookout/.MainActivity } baseActivity=null topActivity=null origActivity=null realActivity=ComponentInfo{com.anuragstpl.firelookout/com.anuragstpl.firelookout.MainActivity} numActivities=0 lastActiveTime=86749 supportsMultiWindow=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{android.window.IWindowContainerToken$Stub$Proxy@6a3de7c} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=null topActivityInfo=null launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=true isVisible=true isVisibleRequested=true isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
+12-25 00:34:03.094  1099  1099 D CarrierSvcBindHelper: onHandleForceStop: [com.anuragstpl.firelookout]
+12-25 00:34:03.115   537  2621 V ActivityManager: Got obituary of 5959:com.anuragstpl.firelookout
+12-25 00:34:03.115   537  2654 I ImeTracker: com.anuragstpl.firelookout:a981d341: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_REMOVE_CLIENT
+12-25 00:34:03.116   537  2654 I ImeTracker: com.anuragstpl.firelookout:a981d341: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-25 00:34:03.116   537  2654 I WindowManager: WIN DEATH: Window{506587a u0 com.anuragstpl.firelookout/com.anuragstpl.firelookout.MainActivity}
+12-25 00:34:03.116   537  2654 W InputManager-JNI: Input channel object '506587a com.anuragstpl.firelookout/com.anuragstpl.firelookout.MainActivity (client)' was disposed without first being removed with the input manager!
+12-25 00:34:03.117   537   804 D ConnectivityService: releasing NetworkRequest [ REQUEST id=156, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: com.anuragstpl.firelookout UnderlyingNetworks: Null] ] (release request)
+12-25 00:34:03.118   537   804 D ConnectivityService: releasing NetworkRequest [ REQUEST id=159, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: com.anuragstpl.firelookout UnderlyingNetworks: Null] ] (release request)
+12-25 00:34:03.118   537   804 D ConnectivityService: releasing NetworkRequest [ REQUEST id=161, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: com.anuragstpl.firelookout UnderlyingNetworks: Null] ] (release request)
+12-25 00:34:03.118   537   804 D ConnectivityService: releasing NetworkRequest [ REQUEST id=163, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: com.anuragstpl.firelookout UnderlyingNetworks: Null] ] (release request)
+12-25 00:34:03.118   537   804 D ConnectivityService: releasing NetworkRequest [ REQUEST id=165, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: com.anuragstpl.firelookout UnderlyingNetworks: Null] ] (release request)
+12-25 00:34:03.320     0     0 I binder  : undelivered transaction 616945, process died.
+12-25 00:34:03.322     0     0 I binder  : undelivered transaction 616726, process died.
+12-25 00:34:03.325     0     0 I binder  : undelivered transaction 616727, process died.
+12-25 00:34:03.331     0     0 I binder  : undelivered transaction 616728, process died.
+12-25 00:34:03.161  3936  3936 I ContentCaptureHelper: Setting logging level to DEBUG
+12-25 00:34:03.294   537   554 V WindowManager: Sent Transition #11 createdAt=12-25 00:34:03.016 via request=TransitionRequestInfo { type = CLOSE, triggerTask = TaskInfo{userId=0 taskId=8 displayId=0 isRunning=false baseIntent=Intent { flg=0x10000000 cmp=com.anuragstpl.firelookout/.MainActivity } baseActivity=null topActivity=null origActivity=null realActivity=ComponentInfo{com.anuragstpl.firelookout/com.anuragstpl.firelookout.MainActivity} numActivities=0 lastActiveTime=86749 supportsMultiWindow=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{RemoteToken{cdecd1f Task{71012ae #8 type=standard A=10192:com.anuragstpl.firelookout}}} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=null topActivityInfo=null launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=true isVisible=true isVisibleRequested=true isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
+12-25 00:34:03.298   537   554 V WindowManager:     info={id=11 t=CLOSE f=0x0 trk=0 r=[0@Point(0, 0)] c=[{WCT{RemoteToken{cdecd1f Task{71012ae #8 type=standard A=10192:com.anuragstpl.firelookout}}} m=CLOSE f=NONE leash=Surface(name=Task=8)/@0x71677c3 sb=Rect(0, 0 - 1080, 1920) eb=Rect(0, 0 - 1080, 1920) d=0},{WCT{RemoteToken{e40de35 Task{ad22017 #1 type=home}}} m=TO_FRONT f=SHOW_WALLPAPER leash=Surface(name=Task=1)/@0x2a19842 sb=Rect(0, 0 - 1080, 1920) eb=Rect(0, 0 - 1080, 1920) d=0},{null m=TO_FRONT f=IS_WALLPAPER leash=Surface(name=WallpaperWindowToken{3cdf384 token=android.os.Binder@da6e597})/@0x8e94b96 sb=Rect(0, 0 - 1080, 1920) eb=Rect(0, 0 - 1080, 1920) d=0}]}
+12-25 00:34:03.307   874   911 V WindowManagerShell:  Checking filter Pair{{types=[] flags=0x0] notFlags=0x0 checks=[{atype=dream independent=true modes=[OPEN,TO_FRONT] flags=NONE mustBeTask=false order=ANY topActivity=null},{atype=home independent=true modes=[CLOSE,TO_BACK] flags=NONE mustBeTask=false order=ANY topActivity=null}]} RemoteTransition { remoteTransition = android.window.IRemoteTransition$Stub$Proxy@fdca50b, appThread = android.app.IApplicationThread$Stub$Proxy@cbdcfe8, debugName = LauncherToDream }}
+12-25 00:34:03.307   874   911 V WindowManagerShell:  Checking filter Pair{{types=[] flags=0x0] notFlags=0x100 checks=[{atype=home independent=true modes=[OPEN,TO_FRONT] flags=NONE mustBeTask=false order=TOP topActivity=ComponentInfo{com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity}},{atype=standard independent=true modes=[CLOSE,TO_BACK] flags=NONE mustBeTask=false order=ANY topActivity=null}]} RemoteTransition { remoteTransition = android.window.IRemoteTransition$Stub$Proxy@79a6601, appThread = android.app.IApplicationThread$Stub$Proxy@d97eca6, debugName = QuickstepLaunchHome }}
+12-25 00:34:03.339   537  2654 W WindowManager: Exception thrown during dispatchAppVisibility Window{506587a u0 com.anuragstpl.firelookout/com.anuragstpl.firelookout.MainActivity EXITING}
+12-25 00:34:05.128   537  2658 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.anuragstpl.firelookout/.MainActivity} with LAUNCH_SINGLE_TASK from uid 2000 (BAL_ALLOW_PERMISSION) result code=0
+12-25 00:34:05.128   874   911 V WindowManagerShell: Transition requested: android.os.BinderProxy@7881caf TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=9 displayId=0 isRunning=true baseIntent=Intent { flg=0x10000000 cmp=com.anuragstpl.firelookout/.MainActivity } baseActivity=ComponentInfo{com.anuragstpl.firelookout/com.anuragstpl.firelookout.MainActivity} topActivity=ComponentInfo{com.anuragstpl.firelookout/com.anuragstpl.firelookout.MainActivity} origActivity=null realActivity=ComponentInfo{com.anuragstpl.firelookout/com.anuragstpl.firelookout.MainActivity} numActivities=1 lastActiveTime=108120 supportsMultiWindow=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{android.window.IWindowContainerToken$Stub$Proxy@c0bb8bc} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=Rect(0, 102 - 0, 0) topActivityInfo=ActivityInfo{af2045 com.anuragstpl.firelookout.MainActivity} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=false isVisible=false isVisibleRequested=false isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
+12-25 00:34:05.139   537   565 I ActivityManager: Start proc 6455:com.anuragstpl.firelookout/u0a192 for next-top-activity {com.anuragstpl.firelookout/com.anuragstpl.firelookout.MainActivity}
+12-25 00:34:05.149   537   934 D CoreBackPreview: Window{59c9045 u0 Splash Screen com.anuragstpl.firelookout}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@a59d4a8, mPriority=0, mIsAnimationCallback=false}
+12-25 00:34:05.273   874   911 V WindowManagerShell:  Checking filter Pair{{types=[] flags=0x0] notFlags=0x0 checks=[{atype=dream independent=true modes=[OPEN,TO_FRONT] flags=NONE mustBeTask=false order=ANY topActivity=null},{atype=home independent=true modes=[CLOSE,TO_BACK] flags=NONE mustBeTask=false order=ANY topActivity=null}]} RemoteTransition { remoteTransition = android.window.IRemoteTransition$Stub$Proxy@fdca50b, appThread = android.app.IApplicationThread$Stub$Proxy@cbdcfe8, debugName = LauncherToDream }}
+12-25 00:34:05.273   874   911 V WindowManagerShell:  Checking filter Pair{{types=[] flags=0x0] notFlags=0x100 checks=[{atype=home independent=true modes=[OPEN,TO_FRONT] flags=NONE mustBeTask=false order=TOP topActivity=ComponentInfo{com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity}},{atype=standard independent=true modes=[CLOSE,TO_BACK] flags=NONE mustBeTask=false order=ANY topActivity=null}]} RemoteTransition { remoteTransition = android.window.IRemoteTransition$Stub$Proxy@79a6601, appThread = android.app.IApplicationThread$Stub$Proxy@d97eca6, debugName = QuickstepLaunchHome }}
+12-25 00:34:05.278   537   554 V WindowManager: Sent Transition #12 createdAt=12-25 00:34:05.123 via request=TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=9 displayId=0 isRunning=true baseIntent=Intent { flg=0x10000000 cmp=com.anuragstpl.firelookout/.MainActivity } baseActivity=ComponentInfo{com.anuragstpl.firelookout/com.anuragstpl.firelookout.MainActivity} topActivity=ComponentInfo{com.anuragstpl.firelookout/com.anuragstpl.firelookout.MainActivity} origActivity=null realActivity=ComponentInfo{com.anuragstpl.firelookout/com.anuragstpl.firelookout.MainActivity} numActivities=1 lastActiveTime=108120 supportsMultiWindow=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{RemoteToken{1d529ee Task{90e3489 #9 type=standard A=10192:com.anuragstpl.firelookout}}} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=Rect(0, 102 - 0, 0) topActivityInfo=ActivityInfo{69d8e8f com.anuragstpl.firelookout.MainActivity} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=false isVisible=false isVisibleRequested=false isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
+12-25 00:34:05.278   537   554 V WindowManager:     info={id=12 t=OPEN f=0x0 trk=0 r=[0@Point(0, 0)] c=[{WCT{RemoteToken{1d529ee Task{90e3489 #9 type=standard A=10192:com.anuragstpl.firelookout}}} m=OPEN f=NONE leash=Surface(name=Task=9)/@0x6f355a2 sb=Rect(0, 0 - 1080, 1920) eb=Rect(0, 0 - 1080, 1920) d=0},{WCT{RemoteToken{e40de35 Task{ad22017 #1 type=home}}} m=TO_BACK f=SHOW_WALLPAPER leash=Surface(name=Task=1)/@0x2a19842 sb=Rect(0, 0 - 1080, 1920) eb=Rect(0, 0 - 1080, 1920) d=0}]}
+12-25 00:34:05.436  6455  6455 W ziparchive: Unable to open '/data/app/~~yjjFbCDCcrUcWNKq_BxLwA==/com.anuragstpl.firelookout-D9n9w90RWm5hZ9MrFzONyw==/base.dm': No such file or directory
+12-25 00:34:05.436  6455  6455 W ziparchive: Unable to open '/data/app/~~yjjFbCDCcrUcWNKq_BxLwA==/com.anuragstpl.firelookout-D9n9w90RWm5hZ9MrFzONyw==/base.dm': No such file or directory
+12-25 00:34:05.706  6455  6455 D nativeloader: Configuring clns-6 for other apk /data/app/~~yjjFbCDCcrUcWNKq_BxLwA==/com.anuragstpl.firelookout-D9n9w90RWm5hZ9MrFzONyw==/base.apk. target_sdk_version=37, uses_libraries=, library_path=/data/app/~~yjjFbCDCcrUcWNKq_BxLwA==/com.anuragstpl.firelookout-D9n9w90RWm5hZ9MrFzONyw==/lib/x86_64:/data/app/~~yjjFbCDCcrUcWNKq_BxLwA==/com.anuragstpl.firelookout-D9n9w90RWm5hZ9MrFzONyw==/base.apk!/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/com.anuragstpl.firelookout
+12-25 00:34:05.712  6455  6455 V GraphicsEnvironment: ANGLE GameManagerService for com.anuragstpl.firelookout: false
+12-25 00:34:05.712  6455  6455 V GraphicsEnvironment: com.anuragstpl.firelookout is not listed in per-application setting
+12-25 00:34:05.818   537   854 D CoreBackPreview: Window{2e6de4d u0 com.anuragstpl.firelookout/com.anuragstpl.firelookout.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@b18e050, mPriority=0, mIsAnimationCallback=false}
+12-25 00:34:05.946   537   554 W ziparchive: Unable to open '/data/app/~~yjjFbCDCcrUcWNKq_BxLwA==/com.anuragstpl.firelookout-D9n9w90RWm5hZ9MrFzONyw==/base.dm': No such file or directory
+12-25 00:34:05.950   537   554 I ActivityTaskManager: Displayed com.anuragstpl.firelookout/.MainActivity for user 0: +824ms
+12-25 00:34:05.968   537  2658 D CoreBackPreview: Window{59c9045 u0 Splash Screen com.anuragstpl.firelookout EXITING}: Setting back callback null
+12-25 00:34:05.968   537  2658 W InputManager-JNI: Input channel object '59c9045 Splash Screen com.anuragstpl.firelookout (client)' was disposed without first being removed with the input manager!
+12-25 00:34:06.147  6497  6497 E ocessService0:0: Not starting debugger since process cannot load the jdwp agent.
+12-25 00:34:06.172   537   565 I ActivityManager: Start proc 6497:com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0/u0i1 for  {com.anuragstpl.firelookout/org.chromium.content.app.SandboxedProcessService0:0}
+12-25 00:34:06.180  6497  6497 I cr_WebViewApkApp: Launched version=113.0.5672.136 minSdkVersion=29 isBundle=false processName=com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0
+12-25 00:34:06.218   537  1289 D ConnectivityService: requestNetwork for uid/pid:10192/6455 activeRequest: null callbackRequest: 172 [NetworkRequest [ REQUEST id=173, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: com.anuragstpl.firelookout UnderlyingNetworks: Null] ]] callback flags: 0 order: 2147483647
+12-25 00:34:06.220   537   797 D WifiNetworkFactory: got request NetworkRequest [ REQUEST id=173, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: com.anuragstpl.firelookout UnderlyingNetworks: Null] ]
+12-25 00:34:06.220   537   797 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=173, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: com.anuragstpl.firelookout UnderlyingNetworks: Null] ]
+12-25 00:34:06.220   537   797 D OemPaidWifiNetworkFactory: got request NetworkRequest [ REQUEST id=173, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: com.anuragstpl.firelookout UnderlyingNetworks: Null] ]
+12-25 00:34:06.220   537   797 D MultiInternetWifiNetworkFactory: got request NetworkRequest [ REQUEST id=173, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: com.anuragstpl.firelookout UnderlyingNetworks: Null] ]
+12-25 00:34:06.241  6455  6455 V Tauri/Plugin: Tauri plugin: pluginId: path, command: getDataDir
+12-25 00:34:06.306   537  2658 I ImeTracker: com.anuragstpl.firelookout:c3c7399: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
+12-25 00:34:06.306   537  2658 I ImeTracker: com.anuragstpl.firelookout:c3c7399: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-25 00:34:06.310  1601  1601 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=com.anuragstpl.firelookout fieldId=0 fieldName=null extras=null}, false)
+12-25 00:34:06.438  6455  6455 V Tauri/Plugin: Tauri plugin: pluginId: mobilekit, command: registerListener
+12-25 00:34:06.461  6455  6455 V Tauri/Plugin: Tauri plugin: pluginId: mobilekit, command: registerListener
+12-25 00:34:06.463  6455  6455 V Tauri/Plugin: Tauri plugin: pluginId: mobilekit, command: getLayout
+12-25 00:34:06.465  6455  6455 V Tauri/Plugin: Tauri plugin: pluginId: mobilekit, command: setSystemBars
+12-25 00:34:06.470  6455  6455 V Tauri/Plugin: Tauri plugin: pluginId: mobilekit, command: preloadAds
+12-25 00:34:06.546   537  1289 D ConnectivityService: requestNetwork for uid/pid:10192/6455 activeRequest: null callbackRequest: 175 [NetworkRequest [ REQUEST id=176, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: com.anuragstpl.firelookout UnderlyingNetworks: Null] ]] callback flags: 0 order: 2147483647
+12-25 00:34:06.547   537   797 D WifiNetworkFactory: got request NetworkRequest [ REQUEST id=176, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: com.anuragstpl.firelookout UnderlyingNetworks: Null] ]
+12-25 00:34:06.547   537   797 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=176, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: com.anuragstpl.firelookout UnderlyingNetworks: Null] ]
+12-25 00:34:06.547   537   797 D OemPaidWifiNetworkFactory: got request NetworkRequest [ REQUEST id=176, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: com.anuragstpl.firelookout UnderlyingNetworks: Null] ]
+12-25 00:34:06.547   537   797 D MultiInternetWifiNetworkFactory: got request NetworkRequest [ REQUEST id=176, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: com.anuragstpl.firelookout UnderlyingNetworks: Null] ]
+12-25 00:34:06.572   537  2225 D ConnectivityService: requestNetwork for uid/pid:10192/6455 activeRequest: null callbackRequest: 177 [NetworkRequest [ REQUEST id=178, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: com.anuragstpl.firelookout UnderlyingNetworks: Null] ]] callback flags: 0 order: 2147483647
+12-25 00:34:06.573   537   797 D WifiNetworkFactory: got request NetworkRequest [ REQUEST id=178, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: com.anuragstpl.firelookout UnderlyingNetworks: Null] ]
+12-25 00:34:06.573   537   797 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=178, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: com.anuragstpl.firelookout UnderlyingNetworks: Null] ]
+12-25 00:34:06.573   537   797 D OemPaidWifiNetworkFactory: got request NetworkRequest [ REQUEST id=178, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: com.anuragstpl.firelookout UnderlyingNetworks: Null] ]
+12-25 00:34:06.574   537   797 D MultiInternetWifiNetworkFactory: got request NetworkRequest [ REQUEST id=178, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: com.anuragstpl.firelookout UnderlyingNetworks: Null] ]
+12-25 00:34:06.574  6455  6455 V Tauri/Plugin: Tauri plugin: pluginId: mobilekit, command: showBanner
+12-25 00:34:06.680   537  2225 D ConnectivityService: requestNetwork for uid/pid:10192/6455 activeRequest: null callbackRequest: 179 [NetworkRequest [ REQUEST id=180, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: com.anuragstpl.firelookout UnderlyingNetworks: Null] ]] callback flags: 0 order: 2147483647
+12-25 00:34:06.689   537   797 D WifiNetworkFactory: got request NetworkRequest [ REQUEST id=180, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: com.anuragstpl.firelookout UnderlyingNetworks: Null] ]
+12-25 00:34:06.689   537   797 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=180, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: com.anuragstpl.firelookout UnderlyingNetworks: Null] ]
+12-25 00:34:06.690   537   797 D OemPaidWifiNetworkFactory: got request NetworkRequest [ REQUEST id=180, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: com.anuragstpl.firelookout UnderlyingNetworks: Null] ]
+12-25 00:34:06.690   537   797 D MultiInternetWifiNetworkFactory: got request NetworkRequest [ REQUEST id=180, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: com.anuragstpl.firelookout UnderlyingNetworks: Null] ]
+12-25 00:34:06.709  6455  6579 W ziparchive: Unable to open '/data/user/0/com.anuragstpl.firelookout/app_pccache/6/DF669A035904711BBC0EA06EC919FF30289C5A3B/pcam.dm': No such file or directory
+12-25 00:34:06.776  6455  6455 W AdWorker(Defaul: type=1400 audit(0.0:56): avc:  granted  { execute } for  path="/data/data/com.anuragstpl.firelookout/app_pccache/6/DF669A035904711BBC0EA06EC919FF30289C5A3B/pcam.jar" dev="dm-40" ino=335876 scontext=u:r:untrusted_app:s0:c192,c256,c512,c768 tcontext=u:object_r:app_data_file:s0:c192,c256,c512,c768 tclass=file app=com.anuragstpl.firelookout
+12-25 00:34:08.202  3936  4031 D StrictMode: 	at libcore.io.BlockGuardOs.access(BlockGuardOs.java:74)
+12-25 00:34:08.202  3936  4031 D StrictMode: 	at libcore.io.ForwardingOs.access(ForwardingOs.java:128)
+12-25 00:34:08.202  3936  4031 D StrictMode: 	at libcore.io.BlockGuardOs.access(BlockGuardOs.java:74)
+12-25 00:34:08.202  3936  4031 D StrictMode: 	at libcore.io.ForwardingOs.access(ForwardingOs.java:128)
+12-25 00:34:08.825  6455  6634 W GooglePlayServicesUtil: Google Play services out of date for com.anuragstpl.firelookout.  Requires 243734000 but found 231818047
+12-25 00:34:08.899  6455  6635 W GooglePlayServicesUtil: Google Play services out of date for com.anuragstpl.firelookout.  Requires 243734000 but found 231818047
+12-25 00:34:08.922  6455  6636 W GooglePlayServicesUtil: Google Play services out of date for com.anuragstpl.firelookout.  Requires 243734000 but found 231818047
+12-25 00:34:09.565  6455  6455 I chromium: [INFO:CONSOLE(1123)] "The jsLoaded GMSG has been sent", source: https://googleads.g.doubleclick.net/mads/static/sdk/native/sdk-core-v40.html (1123)
+12-25 00:34:09.725  5531  6630 I GmsDebugLogger: [73] 1801
+12-25 00:34:09.751  6455  6455 I chromium: [INFO:CONSOLE(1121)] "The jsLoaded GMSG has been sent", source: https://googleads.g.doubleclick.net/mads/static/mad/sdk/native/canary/sdk-core-v40-impl.js?q=canary-experiment&n=true&lv=sdk_20190107_RC02 (1121)
+12-25 00:34:09.757  5531  6630 I GmsDebugLogger: [30] [VisionOcrDynamite.integ:231602402100000],[TfliteDynamiteDynamite.integ:264010405100800],[MlkitOcrCommon.optional:231818100800]
+12-25 00:34:09.785  5531  6630 I GmsDebugLogger: [83] 1 [vision.ocr]
+12-25 00:34:11.108  2864  3869 W libc    : Access denied finding property "persist.adb.tls_server.enable"
+12-25 00:34:11.108  2864  3869 W libc    : Access denied finding property "service.adb.tls.port"
+12-25 00:34:12.092  6455  6662 D ProfileInstaller: Installing profile for com.anuragstpl.firelookout
+12-25 00:34:14.876  6455  6455 I chromium: [INFO:CONSOLE(1123)] "The jsLoaded GMSG has been sent", source: https://googleads.g.doubleclick.net/mads/static/sdk/native/sdk-core-v40.html (1123)
+12-25 00:34:16.205   360  1299 I GoldfishComponentStore: loading dll of path libcodec2_goldfish_vp9dec.so
+12-25 00:34:18.010  6701  6701 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 00:34:18.013  6701  6701 I AndroidRuntime: Using default boot image
+12-25 00:34:18.013  6701  6701 I AndroidRuntime: Leaving lock profiling enabled
+12-25 00:34:18.058  6701  6701 D nativeloader: InitDefaultPublicLibraries for_preload=1: libandroid.so:libaaudio.so:libamidi.so:libbinder_ndk.so:libc.so:libcamera2ndk.so:libdl.so:libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libicu.so:libicui18n.so:libicuuc.so:libjnigraphics.so:liblog.so:libmediandk.so:libm.so:libnativehelper.so:libnativewindow.so:libOpenMAXAL.so:libOpenSLES.so:libRS.so:libstdc++.so:libsync.so:libvulkan.so:libwebviewchromium_plat_support.so:libz.so
+12-25 00:34:18.080  6701  6701 W libc    : Access denied finding property "ro.product.name_for_attestation"
+12-25 00:34:18.080  6701  6701 W libc    : Access denied finding property "ro.product.brand_for_attestation"
+12-25 00:34:18.080  6701  6701 W libc    : Access denied finding property "ro.product.model_for_attestation"
+12-25 00:34:18.081  6701  6701 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-25 00:34:19.135  6701  6701 D AndroidRuntime: Shutting down VM
+12-25 00:34:22.341  6455  6455 V Tauri/Plugin: Tauri plugin: pluginId: mobilekit, command: hideBanner
+12-25 00:34:23.060  6455  6455 V Tauri/Plugin: Tauri plugin: pluginId: mobilekit, command: showBanner
+12-25 00:34:23.224  6497  6513 I chromium: [INFO:audio_latency.cc(179)] audioHardwareBufferSize = 4360
+12-25 00:34:23.260  6455  6455 V Tauri/Plugin: Tauri plugin: pluginId: mobilekit, command: keepAwake
+12-25 00:34:23.270  6455  6455 V Tauri/Plugin: Tauri plugin: pluginId: mobilekit, command: hideBanner
+12-25 00:34:33.440  5531  6736 I GmsDebugLogger: [73] 1801
+12-25 00:34:33.443  5531  6736 I GmsDebugLogger: [30] [VisionOcrDynamite.integ:231602402100000],[TfliteDynamiteDynamite.integ:264010405100800],[MlkitOcrCommon.optional:231818100800]
+12-25 00:34:33.445  5531  6736 I GmsDebugLogger: [83] 1 [vision.ocr]
+12-25 00:34:33.551  5531  5581 I GmsDebugLogger: [73] 1801
+12-25 00:34:33.552  5531  5581 I GmsDebugLogger: [30] [VisionOcrDynamite.integ:231602402100000],[VisionBarcode.optional:231818100800],[TfliteDynamiteDynamite.integ:264010405100800],[MlkitOcrCommon.optional:231818100800],[MapsCoreDynamite.integ:231112103100800],[MlkitBarcodeUi.optional:231818100000]
+12-25 00:34:35.117  5531  6733 W libc    : Access denied finding property "ro.hardware.chipname"
+12-25 00:34:35.212  5531  6735 I GmsDebugLogger: [73] 1801
+12-25 00:34:35.213  5531  6735 I GmsDebugLogger: [30] [MapsCoreDynamite.integ:231112103100800]
+12-25 00:34:35.224  5531  6735 I GmsDebugLogger: [83] 1 [maps_core]
+12-25 00:34:35.282  5531  5618 I GmsDebugLogger: [73] 1801
+12-25 00:34:35.282  5531  5618 I GmsDebugLogger: [30] [VisionOcrDynamite.integ:231602402100000],[TfliteDynamiteDynamite.integ:264010405100800],[MlkitOcrCommon.optional:231818100800]
+12-25 00:34:35.285  5531  5618 I GmsDebugLogger: [83] 1 [vision.ocr]
+12-25 00:34:35.411  5531  6733 I PeopleInitIntentOp: Not initializing debuggability [CONTEXT service_id=5 ]
+12-25 00:34:35.561  5531  6731 I GmsDebugLogger: [73] 1801
+12-25 00:34:35.565  5531  6731 I GmsDebugLogger: [30] [VisionBarcode.optional:231818100800],[TfliteDynamiteDynamite.integ:264010405100800],[MlkitBarcodeUi.optional:231818100000]
+12-25 00:34:35.569  5531  6731 I GmsDebugLogger: [83] 1 [mlkit.barcode.ui]
+12-25 00:34:35.581  2864  6743 W libc    : Access denied finding property "persist.adb.tls_server.enable"
+12-25 00:34:35.581  2864  6743 W libc    : Access denied finding property "service.adb.tls.port"
+12-25 00:34:35.606  5468  5529 I SemanticLocation: 	at libcore.io.IoBridge.open(IoBridge.java:574)
+12-25 00:34:35.606  5468  5529 I SemanticLocation: 	at libcore.io.Linux.open(Native Method)
+12-25 00:34:35.606  5468  5529 I SemanticLocation: 	at libcore.io.ForwardingOs.open(ForwardingOs.java:563)
+12-25 00:34:35.606  5468  5529 I SemanticLocation: 	at libcore.io.BlockGuardOs.open(BlockGuardOs.java:274)
+12-25 00:34:35.606  5468  5529 I SemanticLocation: 	at libcore.io.ForwardingOs.open(ForwardingOs.java:563)
+12-25 00:34:35.606  5468  5529 I SemanticLocation: 	at libcore.io.IoBridge.open(IoBridge.java:560)
+12-25 00:34:35.710  5468  5529 I SemanticLocation: 	at libcore.io.IoBridge.open(IoBridge.java:574)
+12-25 00:34:35.710  5468  5529 I SemanticLocation: 	at libcore.io.Linux.open(Native Method)
+12-25 00:34:35.710  5468  5529 I SemanticLocation: 	at libcore.io.ForwardingOs.open(ForwardingOs.java:563)
+12-25 00:34:35.710  5468  5529 I SemanticLocation: 	at libcore.io.BlockGuardOs.open(BlockGuardOs.java:274)
+12-25 00:34:35.710  5468  5529 I SemanticLocation: 	at libcore.io.ForwardingOs.open(ForwardingOs.java:563)
+12-25 00:34:35.710  5468  5529 I SemanticLocation: 	at libcore.io.IoBridge.open(IoBridge.java:560)
+12-25 00:34:35.976  5531  5618 I GmsDebugLogger: [73] 1801
+12-25 00:34:35.977  5531  5618 I GmsDebugLogger: [30] [TfliteDynamiteDynamite.integ:264010405100800]
+12-25 00:34:35.992  5531  5618 I GmsDebugLogger: [83] 1 [tflite_dynamite]
+12-25 00:34:36.251  5531  6735 I GmsDebugLogger: [73] 1801
+12-25 00:34:36.254  5531  6735 I GmsDebugLogger: [30] [VisionOcrDynamite.integ:231602402100000],[TfliteDynamiteDynamite.integ:264010405100800],[MlkitOcrCommon.optional:231818100800]
+12-25 00:34:36.259  5531  6735 I GmsDebugLogger: [83] 1 [vision.ocr]
+12-25 00:34:39.066  6455  6455 E Tauri/Console: File: http://tauri.localhost/assets/index-UwheQnDr.js - Line 20 - Msg: Blocked call to navigator.vibrate because user hasn't tapped on the frame or any embedded frame yet: https://www.chromestatus.com/feature/5644273861001216.
+12-25 00:34:49.165  6455  6455 E Tauri/Console: File: http://tauri.localhost/assets/index-UwheQnDr.js - Line 20 - Msg: Blocked call to navigator.vibrate because user hasn't tapped on the frame or any embedded frame yet: https://www.chromestatus.com/feature/5644273861001216.
+12-25 00:34:53.831  5531  6825 I GmsDebugLogger: [73] 1801
+12-25 00:34:53.832  5531  6825 I GmsDebugLogger: [30] [VisionOcrDynamite.integ:231602402100000],[TfliteDynamiteDynamite.integ:264010405100800],[MlkitOcrCommon.optional:231818100800]
+12-25 00:34:53.878  5531  6825 I GmsDebugLogger: [83] 1 [vision.ocr]
+12-25 00:35:12.075  6455  6455 E Tauri/Console: File: http://tauri.localhost/assets/index-UwheQnDr.js - Line 20 - Msg: Blocked call to navigator.vibrate because user hasn't tapped on the frame or any embedded frame yet: https://www.chromestatus.com/feature/5644273861001216.
+12-25 00:35:16.748  6455  6455 E Tauri/Console: File: http://tauri.localhost/assets/index-UwheQnDr.js - Line 20 - Msg: Blocked call to navigator.vibrate because user hasn't tapped on the frame or any embedded frame yet: https://www.chromestatus.com/feature/5644273861001216.
+12-25 00:35:28.130  5531  6871 I GmsDebugLogger: [73] 1801
+12-25 00:35:28.144  5531  6871 I GmsDebugLogger: [30] [VisionOcrDynamite.integ:231602402100000],[TfliteDynamiteDynamite.integ:264010405100800],[MlkitOcrCommon.optional:231818100800]
+12-25 00:35:28.192  5531  6871 I GmsDebugLogger: [83] 1 [vision.ocr]
+12-25 00:35:28.280  2864  6877 W libc    : Access denied finding property "persist.adb.tls_server.enable"
+12-25 00:35:28.280  2864  6877 W libc    : Access denied finding property "service.adb.tls.port"
+12-25 00:35:36.132  2864  6885 W libc    : Access denied finding property "persist.adb.tls_server.enable"
+12-25 00:35:36.132  2864  6885 W libc    : Access denied finding property "service.adb.tls.port"
+12-25 00:35:45.899  6455  6455 E Tauri/Console: File: http://tauri.localhost/assets/index-UwheQnDr.js - Line 20 - Msg: Blocked call to navigator.vibrate because user hasn't tapped on the frame or any embedded frame yet: https://www.chromestatus.com/feature/5644273861001216.
+12-25 00:35:52.717  6455  6455 E Tauri/Console: File: http://tauri.localhost/assets/index-UwheQnDr.js - Line 20 - Msg: Blocked call to navigator.vibrate because user hasn't tapped on the frame or any embedded frame yet: https://www.chromestatus.com/feature/5644273861001216.
+12-25 00:35:52.726  6455  6455 V Tauri/Plugin: Tauri plugin: pluginId: mobilekit, command: keepAwake
+12-25 00:35:52.784  6455  6455 V Tauri/Plugin: Tauri plugin: pluginId: mobilekit, command: showBanner
+12-25 00:35:53.719  6455  6455 V Tauri/Plugin: Tauri plugin: pluginId: mobilekit, command: showBanner
+12-25 00:35:53.841  6455  6455 V Tauri/Plugin: Tauri plugin: pluginId: mobilekit, command: keepAwake
+12-25 00:35:53.841  6455  6455 V Tauri/Plugin: Tauri plugin: pluginId: mobilekit, command: hideBanner
+12-25 00:36:05.293  6455  6455 E Tauri/Console: File: http://tauri.localhost/assets/index-UwheQnDr.js - Line 20 - Msg: Blocked call to navigator.vibrate because user hasn't tapped on the frame or any embedded frame yet: https://www.chromestatus.com/feature/5644273861001216.
+12-25 00:36:13.522  6455  6455 E Tauri/Console: File: http://tauri.localhost/assets/index-UwheQnDr.js - Line 20 - Msg: Blocked call to navigator.vibrate because user hasn't tapped on the frame or any embedded frame yet: https://www.chromestatus.com/feature/5644273861001216.
+12-25 00:36:30.639  6455  6455 E Tauri/Console: File: http://tauri.localhost/assets/index-UwheQnDr.js - Line 20 - Msg: Blocked call to navigator.vibrate because user hasn't tapped on the frame or any embedded frame yet: https://www.chromestatus.com/feature/5644273861001216.
+12-25 00:36:37.927  6455  6455 E Tauri/Console: File: http://tauri.localhost/assets/index-UwheQnDr.js - Line 20 - Msg: Blocked call to navigator.vibrate because user hasn't tapped on the frame or any embedded frame yet: https://www.chromestatus.com/feature/5644273861001216.
+12-25 00:36:38.263  5531  6928 I GmsDebugLogger: [73] 1801
+12-25 00:36:38.266  5531  6928 I GmsDebugLogger: [30] [VisionOcrDynamite.integ:231602402100000],[TfliteDynamiteDynamite.integ:264010405100800],[MlkitOcrCommon.optional:231818100800]
+12-25 00:36:38.268  5531  6928 I GmsDebugLogger: [83] 1 [vision.ocr]
+12-25 00:36:56.193  6455  6455 E Tauri/Console: File: http://tauri.localhost/assets/index-UwheQnDr.js - Line 20 - Msg: Blocked call to navigator.vibrate because user hasn't tapped on the frame or any embedded frame yet: https://www.chromestatus.com/feature/5644273861001216.
+12-25 00:37:02.201  6455  6455 E Tauri/Console: File: http://tauri.localhost/assets/index-UwheQnDr.js - Line 20 - Msg: Blocked call to navigator.vibrate because user hasn't tapped on the frame or any embedded frame yet: https://www.chromestatus.com/feature/5644273861001216.
+12-25 00:37:02.206  6455  6455 V Tauri/Plugin: Tauri plugin: pluginId: mobilekit, command: keepAwake
+12-25 00:37:02.252  6455  6455 V Tauri/Plugin: Tauri plugin: pluginId: mobilekit, command: showBanner
+12-25 00:37:03.190  6455  6455 V Tauri/Plugin: Tauri plugin: pluginId: mobilekit, command: showBanner
+12-25 00:37:03.303  6455  6455 V Tauri/Plugin: Tauri plugin: pluginId: mobilekit, command: keepAwake
+12-25 00:37:03.304  6455  6455 V Tauri/Plugin: Tauri plugin: pluginId: mobilekit, command: hideBanner
+12-25 00:37:14.163  6455  6455 E Tauri/Console: File: http://tauri.localhost/assets/index-UwheQnDr.js - Line 20 - Msg: Blocked call to navigator.vibrate because user hasn't tapped on the frame or any embedded frame yet: https://www.chromestatus.com/feature/5644273861001216.
+12-25 00:37:20.673  6455  6455 E Tauri/Console: File: http://tauri.localhost/assets/index-UwheQnDr.js - Line 20 - Msg: Blocked call to navigator.vibrate because user hasn't tapped on the frame or any embedded frame yet: https://www.chromestatus.com/feature/5644273861001216.
+12-25 00:37:26.704  5468  6954 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:37:26.814  5468  6954 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:37:27.495  1717  1717 D AugmentedAutofillService: handleOnConnected(): debug=true, verbose=false
+12-25 00:37:27.873  1146  1146 I ContentCaptureHelper: Setting logging level to DEBUG
+12-25 00:37:36.768  6455  6455 E Tauri/Console: File: http://tauri.localhost/assets/index-UwheQnDr.js - Line 20 - Msg: Blocked call to navigator.vibrate because user hasn't tapped on the frame or any embedded frame yet: https://www.chromestatus.com/feature/5644273861001216.
+12-25 00:37:41.673  6455  6455 E Tauri/Console: File: http://tauri.localhost/assets/index-UwheQnDr.js - Line 20 - Msg: Blocked call to navigator.vibrate because user hasn't tapped on the frame or any embedded frame yet: https://www.chromestatus.com/feature/5644273861001216.
+12-25 00:37:57.798  6455  6455 E Tauri/Console: File: http://tauri.localhost/assets/index-UwheQnDr.js - Line 20 - Msg: Blocked call to navigator.vibrate because user hasn't tapped on the frame or any embedded frame yet: https://www.chromestatus.com/feature/5644273861001216.
+12-25 00:38:04.922  6455  6455 E Tauri/Console: File: http://tauri.localhost/assets/index-UwheQnDr.js - Line 20 - Msg: Blocked call to navigator.vibrate because user hasn't tapped on the frame or any embedded frame yet: https://www.chromestatus.com/feature/5644273861001216.
+12-25 00:38:22.364  6455  6455 E Tauri/Console: File: http://tauri.localhost/assets/index-UwheQnDr.js - Line 20 - Msg: Blocked call to navigator.vibrate because user hasn't tapped on the frame or any embedded frame yet: https://www.chromestatus.com/feature/5644273861001216.
+12-25 00:38:29.370  6455  6455 E Tauri/Console: File: http://tauri.localhost/assets/index-UwheQnDr.js - Line 20 - Msg: Blocked call to navigator.vibrate because user hasn't tapped on the frame or any embedded frame yet: https://www.chromestatus.com/feature/5644273861001216.
+12-25 00:38:29.373  6455  6455 V Tauri/Plugin: Tauri plugin: pluginId: mobilekit, command: keepAwake
+12-25 00:38:29.432  6455  6455 V Tauri/Plugin: Tauri plugin: pluginId: mobilekit, command: showBanner
+12-25 00:38:30.564  6455  6455 V Tauri/Plugin: Tauri plugin: pluginId: mobilekit, command: showBanner
+12-25 00:38:30.651  6455  6455 V Tauri/Plugin: Tauri plugin: pluginId: mobilekit, command: keepAwake
+12-25 00:38:30.654  6455  6455 V Tauri/Plugin: Tauri plugin: pluginId: mobilekit, command: hideBanner
+12-25 00:38:48.142  6455  6455 E Tauri/Console: File: http://tauri.localhost/assets/index-UwheQnDr.js - Line 20 - Msg: Blocked call to navigator.vibrate because user hasn't tapped on the frame or any embedded frame yet: https://www.chromestatus.com/feature/5644273861001216.
+12-25 00:38:54.094  5531  7028 I GmsDebugLogger: [73] 1801
+12-25 00:38:54.098  5531  7028 I GmsDebugLogger: [30] [VisionOcrDynamite.integ:231602402100000],[TfliteDynamiteDynamite.integ:264010405100800],[MlkitOcrCommon.optional:231818100800]
+12-25 00:38:54.181  5531  7028 I GmsDebugLogger: [83] 1 [vision.ocr]
+12-25 00:38:54.283  2864  7034 W libc    : Access denied finding property "persist.adb.tls_server.enable"
+12-25 00:38:54.283  2864  7034 W libc    : Access denied finding property "service.adb.tls.port"
+12-25 00:38:55.407  5468  7048 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:38:55.512  3936  7031 W A       : Can't format flag AndroidGsaVelourJars__velour_crashtest_jar__name to integer.
+12-25 00:38:55.620  5468  7048 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:38:56.069  5468  7052 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:38:56.134  3936  4000 W A       : Can't format flag AndroidGsaVelourJars__velour_crashtest_jar__name to integer.
+12-25 00:38:56.229  5468  7052 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:38:56.555  5468  7052 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:38:56.640  5468  7052 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:38:56.680  3936  4002 W A       : Can't format flag AndroidGsaVelourJars__velour_crashtest_jar__name to integer.
+12-25 00:38:56.950  5468  7056 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:38:57.119  3936  4001 W A       : Can't format flag AndroidGsaVelourJars__velour_crashtest_jar__name to integer.
+12-25 00:38:57.123  5468  7057 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:38:57.291  5468  7094 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:38:57.417  5468  7094 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:38:57.473  5468  7113 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:38:57.501  5468  7056 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:38:57.568  5468  7056 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:38:57.664  5468  7056 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:38:57.694  5531  7025 I GmsDebugLogger: [73] 1801
+12-25 00:38:57.706  5531  7025 I GmsDebugLogger: [30] [VisionOcrDynamite.integ:231602402100000],[TfliteDynamiteDynamite.integ:264010405100800],[MlkitOcrCommon.optional:231818100800]
+12-25 00:38:57.712  5531  7025 I GmsDebugLogger: [83] 1 [vision.ocr]
+12-25 00:38:57.716  5468  7094 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:38:57.796  5468  7048 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:38:57.818  5468  7054 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:38:57.848  5468  7057 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:38:57.862  5468  7049 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:38:57.885  6455  6455 E Tauri/Console: File: http://tauri.localhost/assets/index-UwheQnDr.js - Line 20 - Msg: Blocked call to navigator.vibrate because user hasn't tapped on the frame or any embedded frame yet: https://www.chromestatus.com/feature/5644273861001216.
+12-25 00:38:57.888  5468  7114 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:38:57.913  5468  7049 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:38:57.917  5468  7094 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:38:57.919  5468  7113 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:38:58.037  5468  7051 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:38:58.063  5468  7051 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 00:39:04.295  6455  6455 E Tauri/Console: File: http://tauri.localhost/assets/index-UwheQnDr.js - Line 20 - Msg: Blocked call to navigator.vibrate because user hasn't tapped on the frame or any embedded frame yet: https://www.chromestatus.com/feature/5644273861001216.
+12-25 00:39:07.796  5531  7136 I GmsDebugLogger: [73] 1801
+12-25 00:39:07.801  5531  7136 I GmsDebugLogger: [30] [VisionOcrDynamite.integ:231602402100000],[TfliteDynamiteDynamite.integ:264010405100800],[MlkitOcrCommon.optional:231818100800]
+12-25 00:39:07.805  5531  7136 I GmsDebugLogger: [83] 1 [vision.ocr]
+12-25 00:39:09.909  6455  6455 E Tauri/Console: File: http://tauri.localhost/assets/index-UwheQnDr.js - Line 20 - Msg: Blocked call to navigator.vibrate because user hasn't tapped on the frame or any embedded frame yet: https://www.chromestatus.com/feature/5644273861001216.
+12-25 00:39:14.754  6455  6455 E Tauri/Console: File: http://tauri.localhost/assets/index-UwheQnDr.js - Line 20 - Msg: Blocked call to navigator.vibrate because user hasn't tapped on the frame or any embedded frame yet: https://www.chromestatus.com/feature/5644273861001216.
+12-25 00:39:18.724  6455  6455 E Tauri/Console: File: http://tauri.localhost/assets/index-UwheQnDr.js - Line 20 - Msg: Blocked call to navigator.vibrate because user hasn't tapped on the frame or any embedded frame yet: https://www.chromestatus.com/feature/5644273861001216.
+12-25 00:39:42.885  5531  7154 I GmsDebugLogger: [73] 1801
+12-25 00:39:42.890  5531  7154 I GmsDebugLogger: [30] [VisionOcrDynamite.integ:231602402100000],[TfliteDynamiteDynamite.integ:264010405100800],[MlkitOcrCommon.optional:231818100800]
+12-25 00:39:42.893  5531  7154 I GmsDebugLogger: [83] 1 [vision.ocr]
+12-25 00:39:43.278  6455  6455 E Tauri/Console: File: http://tauri.localhost/assets/index-UwheQnDr.js - Line 20 - Msg: Blocked call to navigator.vibrate because user hasn't tapped on the frame or any embedded frame yet: https://www.chromestatus.com/feature/5644273861001216.
+12-25 00:39:51.173  6455  6455 E Tauri/Console: File: http://tauri.localhost/assets/index-UwheQnDr.js - Line 20 - Msg: Blocked call to navigator.vibrate because user hasn't tapped on the frame or any embedded frame yet: https://www.chromestatus.com/feature/5644273861001216.
+12-25 00:39:51.174  6455  6455 V Tauri/Plugin: Tauri plugin: pluginId: mobilekit, command: keepAwake
+12-25 00:39:51.224  6455  6455 V Tauri/Plugin: Tauri plugin: pluginId: mobilekit, command: showBanner
+12-25 00:39:52.187  6455  6455 V Tauri/Plugin: Tauri plugin: pluginId: mobilekit, command: showBanner
+12-25 00:39:52.311  6455  6455 V Tauri/Plugin: Tauri plugin: pluginId: mobilekit, command: keepAwake
+12-25 00:39:52.311  6455  6455 V Tauri/Plugin: Tauri plugin: pluginId: mobilekit, command: hideBanner
+12-25 00:40:04.804  6455  6455 E Tauri/Console: File: http://tauri.localhost/assets/index-UwheQnDr.js - Line 20 - Msg: Blocked call to navigator.vibrate because user hasn't tapped on the frame or any embedded frame yet: https://www.chromestatus.com/feature/5644273861001216.
+12-25 00:40:11.059  6455  6455 E Tauri/Console: File: http://tauri.localhost/assets/index-UwheQnDr.js - Line 20 - Msg: Blocked call to navigator.vibrate because user hasn't tapped on the frame or any embedded frame yet: https://www.chromestatus.com/feature/5644273861001216.
+12-25 00:40:28.321  6455  6455 E Tauri/Console: File: http://tauri.localhost/assets/index-UwheQnDr.js - Line 20 - Msg: Blocked call to navigator.vibrate because user hasn't tapped on the frame or any embedded frame yet: https://www.chromestatus.com/feature/5644273861001216.
+12-25 00:40:34.887  6455  6455 E Tauri/Console: File: http://tauri.localhost/assets/index-UwheQnDr.js - Line 20 - Msg: Blocked call to navigator.vibrate because user hasn't tapped on the frame or any embedded frame yet: https://www.chromestatus.com/feature/5644273861001216.
+12-25 00:40:44.193  6455  6455 E Tauri/Console: File: http://tauri.localhost/assets/index-UwheQnDr.js - Line 20 - Msg: Blocked call to navigator.vibrate because user hasn't tapped on the frame or any embedded frame yet: https://www.chromestatus.com/feature/5644273861001216.
+12-25 00:40:51.034  6455  6455 E Tauri/Console: File: http://tauri.localhost/assets/index-UwheQnDr.js - Line 20 - Msg: Blocked call to navigator.vibrate because user hasn't tapped on the frame or any embedded frame yet: https://www.chromestatus.com/feature/5644273861001216.
+12-25 00:40:53.086  5531  7182 I GmsDebugLogger: [73] 1801
+12-25 00:40:53.087  5531  7182 I GmsDebugLogger: [30] [VisionOcrDynamite.integ:231602402100000],[TfliteDynamiteDynamite.integ:264010405100800],[MlkitOcrCommon.optional:231818100800]
+12-25 00:40:53.089  5531  7182 I GmsDebugLogger: [83] 1 [vision.ocr]
+12-25 00:41:13.014  6455  6455 E Tauri/Console: File: http://tauri.localhost/assets/index-UwheQnDr.js - Line 20 - Msg: Blocked call to navigator.vibrate because user hasn't tapped on the frame or any embedded frame yet: https://www.chromestatus.com/feature/5644273861001216.
+12-25 00:41:19.470   537  2659 I ActivityManager: Process com.google.android.apps.wellbeing (pid 1623) has died: prev LAST
+12-25 00:41:20.934  6455  6455 E Tauri/Console: File: http://tauri.localhost/assets/index-UwheQnDr.js - Line 20 - Msg: Blocked call to navigator.vibrate because user hasn't tapped on the frame or any embedded frame yet: https://www.chromestatus.com/feature/5644273861001216.
+12-25 00:41:20.936  6455  6455 V Tauri/Plugin: Tauri plugin: pluginId: mobilekit, command: keepAwake
+12-25 00:41:20.993  6455  6455 V Tauri/Plugin: Tauri plugin: pluginId: mobilekit, command: showBanner
+12-25 00:41:21.690  6455  6455 V Tauri/Plugin: Tauri plugin: pluginId: mobilekit, command: requestReview
+12-25 00:41:21.692  6455  6455 I PlayCore: UID: [10192]  PID: [6455] ReviewService : requestInAppReview (com.anuragstpl.firelookout)
+12-25 00:41:21.953  6455  6455 V Tauri/Plugin: Tauri plugin: pluginId: mobilekit, command: showBanner
+12-25 00:41:22.075  6455  6455 V Tauri/Plugin: Tauri plugin: pluginId: mobilekit, command: keepAwake
+12-25 00:41:22.076  6455  6455 V Tauri/Plugin: Tauri plugin: pluginId: mobilekit, command: hideBanner
+12-25 00:41:29.336  6455  6455 E Tauri/Console: File: http://tauri.localhost/assets/index-UwheQnDr.js - Line 20 - Msg: Blocked call to navigator.vibrate because user hasn't tapped on the frame or any embedded frame yet: https://www.chromestatus.com/feature/5644273861001216.
+12-25 00:41:41.413  6455  6455 E Tauri/Console: File: http://tauri.localhost/assets/index-UwheQnDr.js - Line 20 - Msg: Blocked call to navigator.vibrate because user hasn't tapped on the frame or any embedded frame yet: https://www.chromestatus.com/feature/5644273861001216.
+12-25 00:41:49.807  6455  6455 E Tauri/Console: File: http://tauri.localhost/assets/index-UwheQnDr.js - Line 20 - Msg: Blocked call to navigator.vibrate because user hasn't tapped on the frame or any embedded frame yet: https://www.chromestatus.com/feature/5644273861001216.
+12-25 00:41:54.339  6455  6455 E Tauri/Console: File: http://tauri.localhost/assets/index-UwheQnDr.js - Line 20 - Msg: Blocked call to navigator.vibrate because user hasn't tapped on the frame or any embedded frame yet: https://www.chromestatus.com/feature/5644273861001216.
+12-25 00:41:56.933  6455  6455 E Tauri/Console: File: http://tauri.localhost/assets/index-UwheQnDr.js - Line 20 - Msg: Blocked call to navigator.vibrate because user hasn't tapped on the frame or any embedded frame yet: https://www.chromestatus.com/feature/5644273861001216.
+12-25 00:42:05.856  6455  6455 E Tauri/Console: File: http://tauri.localhost/assets/index-UwheQnDr.js - Line 20 - Msg: Blocked call to navigator.vibrate because user hasn't tapped on the frame or any embedded frame yet: https://www.chromestatus.com/feature/5644273861001216.
+12-25 00:42:23.648  6455  6455 E Tauri/Console: File: http://tauri.localhost/assets/index-UwheQnDr.js - Line 20 - Msg: Blocked call to navigator.vibrate because user hasn't tapped on the frame or any embedded frame yet: https://www.chromestatus.com/feature/5644273861001216.
+12-25 00:42:24.655  6455  6455 E Tauri/Console: File: http://tauri.localhost/assets/index-UwheQnDr.js - Line 20 - Msg: Blocked call to navigator.vibrate because user hasn't tapped on the frame or any embedded frame yet: https://www.chromestatus.com/feature/5644273861001216.
+12-25 00:42:27.201  6455  6455 E Tauri/Console: File: http://tauri.localhost/assets/index-UwheQnDr.js - Line 20 - Msg: Blocked call to navigator.vibrate because user hasn't tapped on the frame or any embedded frame yet: https://www.chromestatus.com/feature/5644273861001216.
+12-25 00:42:30.757  6455  6455 E Tauri/Console: File: http://tauri.localhost/assets/index-UwheQnDr.js - Line 20 - Msg: Blocked call to navigator.vibrate because user hasn't tapped on the frame or any embedded frame yet: https://www.chromestatus.com/feature/5644273861001216.
+12-25 00:42:37.463  6455  6455 E Tauri/Console: File: http://tauri.localhost/assets/index-UwheQnDr.js - Line 20 - Msg: Blocked call to navigator.vibrate because user hasn't tapped on the frame or any embedded frame yet: https://www.chromestatus.com/feature/5644273861001216.
+12-25 00:42:37.468  6455  6455 V Tauri/Plugin: Tauri plugin: pluginId: mobilekit, command: keepAwake
+12-25 00:42:37.518  6455  6455 V Tauri/Plugin: Tauri plugin: pluginId: mobilekit, command: showBanner
+12-25 00:42:38.449  6455  6455 V Tauri/Plugin: Tauri plugin: pluginId: mobilekit, command: showBanner
+12-25 00:42:40.114  6455  6455 V Tauri/Plugin: Tauri plugin: pluginId: mobilekit, command: hideBanner
+12-25 00:42:42.069  6455  6455 V Tauri/Plugin: Tauri plugin: pluginId: mobilekit, command: showBanner
+12-25 00:42:42.188  6455  6455 V Tauri/Plugin: Tauri plugin: pluginId: mobilekit, command: keepAwake
+12-25 00:42:42.189  6455  6455 V Tauri/Plugin: Tauri plugin: pluginId: mobilekit, command: hideBanner
+12-25 00:42:59.083  6455  6455 E Tauri/Console: File: http://tauri.localhost/assets/index-UwheQnDr.js - Line 20 - Msg: Blocked call to navigator.vibrate because user hasn't tapped on the frame or any embedded frame yet: https://www.chromestatus.com/feature/5644273861001216.
+12-25 00:42:59.421  6455  6455 V Tauri/Plugin: Tauri plugin: pluginId: mobilekit, command: hideBanner
+12-25 00:43:01.113  6455  6455 V Tauri/Plugin: Tauri plugin: pluginId: mobilekit, command: showBanner
+12-25 00:43:01.924  6455  6455 V Tauri/Plugin: Tauri plugin: pluginId: mobilekit, command: keepAwake
+12-25 00:43:01.925  6455  6455 V Tauri/Plugin: Tauri plugin: pluginId: mobilekit, command: hideBanner
+12-25 00:43:09.220  6455  6455 E Tauri/Console: File: http://tauri.localhost/assets/index-UwheQnDr.js - Line 20 - Msg: Blocked call to navigator.vibrate because user hasn't tapped on the frame or any embedded frame yet: https://www.chromestatus.com/feature/5644273861001216.
+12-25 00:43:13.460     0     0 I binder  : undelivered transaction 765680, process died.
+12-25 00:43:13.461     0     0 I binder  : undelivered transaction 727168, process died.
+12-25 00:43:13.297  5531  7272 I GmsDebugLogger: [73] 1801
+12-25 00:43:13.300  5531  7272 I GmsDebugLogger: [30] [VisionOcrDynamite.integ:231602402100000],[TfliteDynamiteDynamite.integ:264010405100800],[MlkitOcrCommon.optional:231818100800]
+12-25 00:43:13.523     0     0 I binder  : undelivered transaction 161425, process died.
+12-25 00:43:13.525     0     0 I binder  : undelivered transaction 171426, process died.
+12-25 00:43:13.528     0     0 I binder  : undelivered transaction 192690, process died.
+12-25 00:43:13.547     0     0 I binder  : undelivered transaction 193497, process died.
+12-25 00:43:13.552     0     0 I binder  : undelivered transaction 196194, process died.
+12-25 00:43:13.553     0     0 I binder  : undelivered transaction 198403, process died.
+12-25 00:43:13.555     0     0 I binder  : undelivered transaction 198805, process died.
+12-25 00:43:13.558     0     0 I binder  : undelivered transaction 199134, process died.
+12-25 00:43:13.357   537  2370 I StatusBarManagerService: binder died for pkg=com.google.android.googlesdksetup
+12-25 00:43:13.386  5531  7272 I GmsDebugLogger: [83] 1 [vision.ocr]
+12-25 00:43:13.421  7278  7278 E ndroid.settings: Not starting debugger since process cannot load the jdwp agent.
+12-25 00:43:13.518  2864  2923 W libc    : Access denied finding property "persist.adb.tls_server.enable"
+12-25 00:43:13.543  2864  2923 W libc    : Access denied finding property "service.adb.tls.port"
+12-25 00:43:17.760  6455  6455 E Tauri/Console: File: http://tauri.localhost/assets/index-UwheQnDr.js - Line 20 - Msg: Blocked call to navigator.vibrate because user hasn't tapped on the frame or any embedded frame yet: https://www.chromestatus.com/feature/5644273861001216.
+12-25 00:43:35.559  6455  6455 E Tauri/Console: File: http://tauri.localhost/assets/index-UwheQnDr.js - Line 20 - Msg: Blocked call to navigator.vibrate because user hasn't tapped on the frame or any embedded frame yet: https://www.chromestatus.com/feature/5644273861001216.
+12-25 00:43:39.719  6455  6455 E Tauri/Console: File: http://tauri.localhost/assets/index-UwheQnDr.js - Line 20 - Msg: Blocked call to navigator.vibrate because user hasn't tapped on the frame or any embedded frame yet: https://www.chromestatus.com/feature/5644273861001216.
+12-25 00:43:49.635  6455  6455 E Tauri/Console: File: http://tauri.localhost/assets/index-UwheQnDr.js - Line 20 - Msg: Blocked call to navigator.vibrate because user hasn't tapped on the frame or any embedded frame yet: https://www.chromestatus.com/feature/5644273861001216.
+12-25 00:43:59.408     0     0 W binder_debug: 107 callbacks suppressed
+12-25 00:43:59.408     0     0 I binder  : undelivered transaction 833871, process died.
+12-25 00:43:59.419     0     0 I binder  : undelivered transaction 820813, process died.
+12-25 00:44:00.058  6455  6455 E Tauri/Console: File: http://tauri.localhost/assets/index-UwheQnDr.js - Line 20 - Msg: Blocked call to navigator.vibrate because user hasn't tapped on the frame or any embedded frame yet: https://www.chromestatus.com/feature/5644273861001216.
+12-25 00:44:10.530  6455  6455 E Tauri/Console: File: http://tauri.localhost/assets/index-UwheQnDr.js - Line 20 - Msg: Blocked call to navigator.vibrate because user hasn't tapped on the frame or any embedded frame yet: https://www.chromestatus.com/feature/5644273861001216.
+12-25 00:44:11.741  6455  6455 E Tauri/Console: File: http://tauri.localhost/assets/index-UwheQnDr.js - Line 20 - Msg: Blocked call to navigator.vibrate because user hasn't tapped on the frame or any embedded frame yet: https://www.chromestatus.com/feature/5644273861001216.
+12-25 00:44:12.333  6455  6455 E Tauri/Console: File: http://tauri.localhost/assets/index-UwheQnDr.js - Line 20 - Msg: Blocked call to navigator.vibrate because user hasn't tapped on the frame or any embedded frame yet: https://www.chromestatus.com/feature/5644273861001216.
+12-25 00:44:17.858  6455  6455 E Tauri/Console: File: http://tauri.localhost/assets/index-UwheQnDr.js - Line 20 - Msg: Blocked call to navigator.vibrate because user hasn't tapped on the frame or any embedded frame yet: https://www.chromestatus.com/feature/5644273861001216.
+12-25 00:44:20.588  6455  6455 E Tauri/Console: File: http://tauri.localhost/assets/index-UwheQnDr.js - Line 20 - Msg: Blocked call to navigator.vibrate because user hasn't tapped on the frame or any embedded frame yet: https://www.chromestatus.com/feature/5644273861001216.
+12-25 00:44:24.723  6455  6455 E Tauri/Console: File: http://tauri.localhost/assets/index-UwheQnDr.js - Line 20 - Msg: Blocked call to navigator.vibrate because user hasn't tapped on the frame or any embedded frame yet: https://www.chromestatus.com/feature/5644273861001216.
+12-25 00:44:24.746  6455  6455 V Tauri/Plugin: Tauri plugin: pluginId: mobilekit, command: keepAwake
+12-25 00:44:24.802  6455  6455 V Tauri/Plugin: Tauri plugin: pluginId: mobilekit, command: showBanner
+12-25 00:44:25.701  6455  7323 W GooglePlayServicesUtil: Google Play services out of date for com.anuragstpl.firelookout.  Requires 243734000 but found 231818047
+12-25 00:44:25.740  6455  6455 V Tauri/Plugin: Tauri plugin: pluginId: mobilekit, command: hideBanner
+12-25 00:44:27.665  6455  6455 V Tauri/Plugin: Tauri plugin: pluginId: mobilekit, command: showBanner
+12-25 00:44:28.172  6455  6455 V Tauri/Plugin: Tauri plugin: pluginId: mobilekit, command: keepAwake
+12-25 00:44:28.173  6455  6455 V Tauri/Plugin: Tauri plugin: pluginId: mobilekit, command: hideBanner
+12-25 00:45:10.809  6455  6455 E Tauri/Console: File: http://tauri.localhost/assets/index-UwheQnDr.js - Line 20 - Msg: Blocked call to navigator.vibrate because user hasn't tapped on the frame or any embedded frame yet: https://www.chromestatus.com/feature/5644273861001216.
+12-25 00:45:11.456  6455  6455 V Tauri/Plugin: Tauri plugin: pluginId: mobilekit, command: hideBanner
+12-25 00:45:13.117  6455  6455 V Tauri/Plugin: Tauri plugin: pluginId: mobilekit, command: showBanner
+12-25 00:45:13.820  6455  6455 V Tauri/Plugin: Tauri plugin: pluginId: mobilekit, command: showBanner
+12-25 00:45:15.130  6455  6455 V Tauri/Plugin: Tauri plugin: pluginId: mobilekit, command: hideBanner
