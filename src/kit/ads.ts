@@ -23,9 +23,9 @@ const TEST: Record<"android" | "ios", Units> = {
 };
 
 const LIVE_ANDROID: Units = {
-  banner: "ca-app-pub-8720815874378650/3436033617",
-  rewarded: "ca-app-pub-8720815874378650/2303236147",
-  interstitial: "ca-app-pub-8720815874378650/4424993290",
+  banner: "ca-app-pub-8720815874378650/8160411529",
+  rewarded: "ca-app-pub-8720815874378650/8742865452",
+  interstitial: "ca-app-pub-8720815874378650/6514432568",
 };
 
 const LIVE_IOS: Units = {
